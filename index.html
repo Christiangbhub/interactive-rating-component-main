@@ -16,21 +16,69 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <!-- Rating state start -->
+    <main>
+      <div class="container">
+        <form action="#">
+          <div class="star-icon">
+            <img src="./images/icon-star.svg" alt="" />
+          </div>
+          <div class="main-content">
+            <h1>How did we do?</h1>
+            <p class="text-faded-grey">
+              Please let us know how we did with your support request. All
+              feedback is appreciated to help us improve our offering!
+            </p>
+          </div>
+          <div class="user-ratings-selection">
+            <fieldset>
+              <div class="input_group">
+                <input
+                  class="radio_button"
+                  type="radio"
+                  id="1"
+                  value="1"
+                  name="rating"
+                />
+                <label class="overlay_text" for="1">1</label>
+              </div>
 
-    How did we do? Please let us know how we did with your support request. All
-    feedback is appreciated to help us improve our offering! 1 2 3 4 5 Submit
+              <div class="input_group">
+                <input class="radio_button" type="radio" id="2" name="rating" />
+                <label class="overlay_text" for="2">2</label>
+              </div>
 
-    <!-- Rating state end -->
+              <div class="input_group">
+                <input class="radio_button" type="radio" id="3" name="rating" />
+                <label class="overlay_text" for="3">3</label>
+              </div>
 
-    <!-- Thank you state start -->
+              <div class="input_group">
+                <input class="radio_button" type="radio" id="4" name="rating" />
+                <label class="overlay_text" for="4">4</label>
+              </div>
+
+              <div class="input_group">
+                <input class="radio_button" type="radio" id="5" name="rating" />
+                <label class="overlay_text" for="5">5</label>
+              </div>
+            </fieldset>
+          </div>
+          <button class="btn orange-btn" type="submit">submit</button>
+        </form>
+      </div>
+    </main>
+    <!-- 
+    Rating state start
+
+    1 2 3 4 5 Submit
+
+
 
     You selected
-    <!-- Add rating here -->
     out of 5 Thank you! We appreciate you taking the time to give a rating. If
-    you ever need more support, don’t hesitate to get in touch!
-
-    <!-- Thank you state end -->
+    you ever need more support, don’t hesitate to get in touch! Thank you state
+    end
+     -->
 
     <script src="./script.js"></script>
   </body>

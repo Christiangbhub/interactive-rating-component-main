@@ -1,0 +1,214 @@
+/* font */
+
+@import url("https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* css reset */
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1,
+h2,
+h3,
+h4 {
+  text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+/* css */
+:root {
+  --Orange-500: hsl(25, 97%, 53%);
+  --White: hsl(0, 100%, 100%);
+  --Grey-500: hsl(217, 12%, 63%);
+  --Grey-900: hsl(213, 19%, 18%);
+  --Grey-950: hsl(216, 12%, 8%);
+  --fade: rgba(128, 128, 128, 0.225);
+}
+
+body {
+  font-family: "Overpass", sans-serif;
+  background-color: var(--Grey-950);
+  color: var(--White);
+  display: grid;
+  place-items: center;
+}
+
+main {
+  padding: 2em;
+}
+
+.text-faded-grey {
+  color: var(--Grey-500);
+  font-size: 0.9em;
+}
+
+.container {
+  background-color: var(--Grey-900);
+  border-radius: 1rem;
+  padding: 2.5rem;
+  max-width: 25rem;
+}
+
+.star-icon {
+  background-color: var(--fade);
+  width: 3rem;
+  height: 3rem;
+  border-radius: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+fieldset {
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 1em 0;
+}
+
+.radio_button {
+  /* width: 2em; */
+  padding: 1em;
+  background-color: var(--fade);
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border-radius: 100%;
+  /* margin-inline: 0.5em; */
+}
+
+.radio_button:hover {
+  cursor: pointer;
+  background-color: var(--Orange-500);
+}
+
+.input_group {
+  position: relative;
+}
+
+.overlay_text {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  bottom: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.8em;
+  color: white;
+}
+
+input[type="radio"]:checked {
+  background-color: var(--White);
+}
+
+.btn {
+  border: none;
+  padding: 1em 0;
+  width: 100%;
+  border-radius: 2rem;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.orange-btn {
+  background-color: var(--Orange-500);
+  font-size: 0.9em;
+  letter-spacing: 0.2em;
+}
+
+.orange-btn:hover {
+  background-color: var(--White);
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 1.8em;
+}
+
+@media (min-width: 25rem) {
+  .radio_button {
+    padding: 1.2em;
+  }
+}
